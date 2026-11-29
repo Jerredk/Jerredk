@@ -15,6 +15,6 @@ I've been building since 2008, when a music database I made earned its first rev
 AI agents and workflows for revenue teams (CRM automation, evals, cost per task, governance), plus small personal productivity tools. My view: AI-native revenue teams aren't built from point solutions. They come from redesigning commercial systems AI-first, then proving it with evaluation and unit economics.
 
 - **[AI Deal Desk](https://github.com/Jerredk/ai-deal-desk):** Quote-review agent where code owns margin math and the model flags risk. Guardrails lifted risk-flag F1 from 0.76 to 1.00 and cut median API cost in half.
-- **[WhatsApp Knowledge Vault](https://github.com/Jerredk/whatsapp-notetaker):** Multimodal Knowledge & Bookmarking Agent for WhatsApp. Productivity tool for remembering things from books, posts, and articles. Send a highlight, photo, or link on WhatsApp and it saves the takeaway with an action item.
+- **[WhatsApp Knowledge Vault](https://github.com/Jerredk/whatsapp-notetaker):** Multimodal Knowledge & Bookmarking Agent for WhatsApp. Productivity tool for remembering things from books, posts, and articles. Send a highlight, photo, or link on WhatsApp and it saves the takeaway and action.
 
 Open to conversations on AI-native revenue operations.
