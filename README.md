@@ -1,6 +1,6 @@
 ### Hi, I'm Jeroen (Jay) 👋
 
-[meetjeroen.com](https://meetjeroen.com) · [LinkedIn](https://linkedin.com/in/jeroendekoninck)
+🌐 [meetjeroen.com](https://meetjeroen.com) · 💼 [LinkedIn](https://linkedin.com/in/jeroendekoninck)
 
 **Go-to-market and revenue operations leader | Sydney, Australia (from Belgium)**
 
