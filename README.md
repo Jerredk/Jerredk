@@ -10,7 +10,7 @@ Along the way I've led managers of managers across multiple countries and built 
 
 I've been building since 2008, when a music database I made earned its first revenue from ad inventory sold to iHeartRadio. In 2020 I built WeStudyTogether with a small team, a peer-to-peer learning platform that reached 2,000 users in two weeks and won the European Commission's EUvsVirus competition (20,900 participants).
 
-#### What I'm building here
+#### What I'm building and testing here
 
 AI agents and workflows for revenue and go-to-market (CRM automation, evals, cost per task, governance), plus small personal productivity tools. My view: AI-native revenue teams aren't built from point solutions. They come from redesigning commercial systems AI-first, then proving it with evaluation and unit economics. Lessons are written up [in public](https://meetjeroen.com/explorations).
 
